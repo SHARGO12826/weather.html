@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkyCast Weather App</title>
+
+<style>
+  /* Universal Selector */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, sans-serif;
+  }
+
+  /* Body Background */
+  body {
+    background-color: #1e3c72;
+    background-image: linear-gradient(to bottom, #1e3c72, #2a5298);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+    text-align: center;
+    padding: 30px;
+  }
+
+  h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+    color: #d6eaff;
+    margin-bottom: 30px;
+  }
+
+  /* Current Weather Card */
+  .weather-card {
+    width: 420px;
+    margin: auto;
+    padding: 25px;
+    border: 3px solid white;
+    border-radius: 20px;
+    background-image: linear-gradient(to right, #4facfe, #00f2fe);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  }
+
+  .weather-icon {
+    font-size: 70px;
+    animation: spinSun 4s infinite linear;
+  }
+
+  #temperature {
+    font-size: 50px;
+    font-weight: bold;
+    color: #fff8b3;
+    margin: 15px 0;
+  }
+
+  .details {
+    font-size: 18px;
+    margin: 8px 0;
+  }
+
+  /* Forecast Section */
+  .forecast-section {
+    width: 650px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 3px solid white;
+    border-radius: 20px;
+    background-image: radial-gradient(circle, #ffffff, #cfe8ff);
+    color: #003366;
+  }
+
+  .forecast-title {
+    margin-bottom: 15px;
+    color: #003366;
+  }
+
+  .day {
+    border: 2px solid #4682b4;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 10px;
+    background-color: rgba(255,255,255,0.7);
+    font-size: 17px;
+  }
+
+  /* Group Selector */
+  h2, h3 {
+    margin-bottom: 15px;
+  }
+
+  /* Animation */
+  @keyframes spinSun {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  /* Responsive Design */
+  @media (max-width: 700px) {
+    .weather-card,
+    .forecast-section {
+      width: 100%;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<h1>SkyCast Weather App</h1>
+
+<p class="subtitle">
+  Stay updated with real-time weather information.
+</p>
+
+<div class="weather-card">
+
+  <h2>Current Weather</h2>
+
+  <div class="weather-icon">☀️</div>
+
+  <p id="temperature">31°C</p>
+
+  <p class="details">City: DHAKA</p>
+  <p class="details">Condition: Sunny</p>
+  <p class="details">Humidity: 55%</p>
+  <p class="details">Wind Speed: 10 km/h</p>
+
+</div>
+
+<div class="forecast-section">
+
+  <h2>5-Day Forecast</h2>
+
+  <h3 class="forecast-title">Upcoming Weather</h3>
+
+  <p class="day">Monday ☀️ - 31°C</p>
+  <p class="day">Tuesday ⛅ - 29°C</p>
+  <p class="day">Wednesday 🌧️ - 25°C</p>
+  <p class="day">Thursday 🌦️ - 27°C</p>
+  <p class="day">Friday ☀️ - 32°C</p>
+
+</div>
+
+</body>
+</html>
